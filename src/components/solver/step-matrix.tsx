@@ -34,9 +34,9 @@ export function MatrixView({ snapshot, headers, stepKey }: MatrixViewProps) {
       isPivot
         ? "bg-primary text-primary-foreground font-bold ring-2 ring-primary/40"
         : changed
-          ? "bg-primary/10 text-foreground"
+          ? "bg-[#A7C4A0]/40 dark:bg-primary/15 text-foreground"
           : isRef
-            ? "bg-amber-500/15 text-foreground"
+            ? "bg-amber-500/15 dark:bg-[#FBBF24]/15 text-foreground"
             : "bg-muted/50 text-foreground",
     );
   };

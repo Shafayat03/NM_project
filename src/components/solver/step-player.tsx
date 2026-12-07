@@ -45,11 +45,11 @@ const KIND_LABELS: Record<SolveStep["kind"], string> = {
 const KIND_COLORS: Record<SolveStep["kind"], string> = {
   init: "bg-secondary text-secondary-foreground",
   pivot: "bg-amber-500/15 text-amber-700 dark:text-amber-400",
-  eliminate: "bg-primary/10 text-primary",
+  eliminate: "bg-[#A7C4A0]/30 text-[#4a6b45] dark:bg-[#FBBF24]/20 dark:text-[#FBBF24]",
   scale: "bg-primary/10 text-primary",
-  "back-substitute": "bg-teal-500/15 text-teal-700 dark:text-teal-400",
-  multiply: "bg-teal-500/15 text-teal-700 dark:text-teal-400",
-  result: "bg-emerald-600 text-white",
+  "back-substitute": "bg-primary/10 text-primary",
+  multiply: "bg-primary/10 text-primary",
+  result: "bg-primary text-primary-foreground",
 };
 
 interface StepPlayerProps {

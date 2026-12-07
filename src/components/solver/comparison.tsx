@@ -28,7 +28,7 @@ import { getMethod, type CompareEntry, type CompareResponse } from "@/lib/numeri
 import { fmt, fmtExp } from "@/lib/numerical/format";
 import { cn } from "@/lib/utils";
 
-const BAR_COLORS = ["#059669", "#0d9488", "#65a30d", "#d97706", "#ea580c"];
+const BAR_COLORS = ["#5A2E7A", "#A855F7", "#C9B9D9", "#FBBF24", "#A7C4A0"];
 
 interface ComparisonPanelProps {
   compare: CompareResponse | null;
@@ -117,12 +117,12 @@ export function ComparisonPanel({
                     <span className="flex items-center gap-1.5 flex-wrap">
                       {m.name}
                       {e.method === fastest && (
-                        <Badge className="bg-emerald-600 text-white gap-1 border-transparent text-[10px]">
+                        <Badge className="bg-primary text-primary-foreground gap-1 border-transparent text-[10px]">
                           <Trophy className="h-3 w-3" /> fastest
                         </Badge>
                       )}
                       {e.method === mostAccurate && (
-                        <Badge className="bg-teal-600 text-white gap-1 border-transparent text-[10px]">
+                        <Badge className="bg-primary/80 text-primary-foreground gap-1 border-transparent text-[10px]">
                           <Trophy className="h-3 w-3" /> most accurate
                         </Badge>
                       )}

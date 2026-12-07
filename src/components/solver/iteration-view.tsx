@@ -61,17 +61,17 @@ const STATUS_META: Record<
 > = {
   converged: {
     label: "Converged",
-    className: "bg-emerald-600 text-white",
+    className: "bg-primary text-primary-foreground",
     icon: <CheckCircle2 className="h-3.5 w-3.5" />,
   },
   solved: {
     label: "Solved",
-    className: "bg-emerald-600 text-white",
+    className: "bg-primary text-primary-foreground",
     icon: <CheckCircle2 className="h-3.5 w-3.5" />,
   },
   "max-iterations": {
     label: "Iteration limit reached",
-    className: "bg-amber-500/20 text-amber-700 dark:text-amber-400",
+    className: "bg-amber-500/20 text-amber-700 dark:text-[#FBBF24]",
     icon: <Clock className="h-3.5 w-3.5" />,
   },
   diverged: {
@@ -91,7 +91,7 @@ const STATUS_META: Record<
   },
   "infinite-solutions": {
     label: "Infinite solutions",
-    className: "bg-amber-500/20 text-amber-700 dark:text-amber-400",
+    className: "bg-amber-500/20 text-amber-700 dark:text-[#FBBF24]",
     icon: <AlertTriangle className="h-3.5 w-3.5" />,
   },
   "zero-diagonal": {
@@ -222,7 +222,7 @@ export function IterationView({
                 type="monotone"
                 dataKey="stepError"
                 name={"\u2016x\u2096 - x\u2096\u208B\u2081\u2016\u221E"}
-                stroke="#059669"
+                stroke="#7C3AED"
                 strokeWidth={2}
                 dot={false}
                 isAnimationActive={false}

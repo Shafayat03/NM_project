@@ -317,7 +317,10 @@ export default function Page() {
               className="inline-flex h-9 w-9 items-center justify-center rounded-md hover:bg-accent transition-colors"
               aria-label="View source on GitHub"
             >
-              <Github className="h-4.5 w-4.5" aria-hidden="true" />
+              <Github
+                className="h-4.5 w-4.5 text-[#5A2E7A] dark:text-[#E9D5FF]"
+                aria-hidden="true"
+              />
             </a>
             <ThemeToggle />
           </div>
@@ -362,7 +365,7 @@ export default function Page() {
           <Card className="lg:col-span-3">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
-                <Calculator className="h-4 w-4 text-primary" aria-hidden="true" />
+                <Calculator className="h-4 w-4 text-primary dark:text-[#E9D5FF]" aria-hidden="true" />
                 System Input
               </CardTitle>
               <CardDescription>
@@ -413,7 +416,10 @@ export default function Page() {
                   size="sm"
                   onClick={() => fileRef.current?.click()}
                 >
-                  <FileUp className="h-4 w-4" aria-hidden="true" />
+                  <FileUp
+                    className="h-4 w-4 text-[#C9B9D9] dark:text-[#E9D5FF]"
+                    aria-hidden="true"
+                  />
                   Import CSV
                 </Button>
                 <input
@@ -431,11 +437,17 @@ export default function Page() {
                 />
 
                 <Button variant="outline" size="sm" onClick={handleRandom}>
-                  <Dices className="h-4 w-4" aria-hidden="true" />
+                  <Dices
+                    className="h-4 w-4 text-[#C9B9D9] dark:text-[#E9D5FF]"
+                    aria-hidden="true"
+                  />
                   Random
                 </Button>
                 <Button variant="outline" size="sm" onClick={handleClear}>
-                  <Eraser className="h-4 w-4" aria-hidden="true" />
+                  <Eraser
+                    className="h-4 w-4 text-[#C9B9D9] dark:text-[#E9D5FF]"
+                    aria-hidden="true"
+                  />
                   Clear
                 </Button>
               </div>
@@ -474,7 +486,7 @@ export default function Page() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <BookOpenText
-                  className="h-4 w-4 text-primary"
+                  className="h-4 w-4 text-primary dark:text-[#E9D5FF]"
                   aria-hidden="true"
                 />
                 Numerical Method
@@ -567,7 +579,7 @@ export default function Page() {
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
               <GraduationCap
-                className="h-4 w-4 text-primary"
+                className="h-4 w-4 text-primary dark:text-[#E9D5FF]"
                 aria-hidden="true"
               />
               About the Methods

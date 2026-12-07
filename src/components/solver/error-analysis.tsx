@@ -61,8 +61,8 @@ function MetricCard({
 }) {
   const toneClass = {
     default: "text-foreground",
-    good: "text-emerald-600 dark:text-emerald-400",
-    warn: "text-amber-600 dark:text-amber-400",
+    good: "text-[#4a6b45] dark:text-[#A7C4A0]",
+    warn: "text-amber-600 dark:text-[#FBBF24]",
     bad: "text-destructive",
   }[tone];
   return (
@@ -116,12 +116,12 @@ export function ErrorAnalysisPanel({
   const dominanceMeta = {
     strict: {
       label: "Strict",
-      className: "bg-emerald-600 text-white",
+      className: "bg-primary text-primary-foreground",
       note: "Jacobi and Gauss-Seidel convergence is guaranteed.",
     },
     weak: {
       label: "Weak",
-      className: "bg-amber-500/20 text-amber-700 dark:text-amber-400",
+      className: "bg-amber-500/20 text-amber-700 dark:text-[#FBBF24]",
       note: "Convergence possible but not guaranteed.",
     },
     none: {
@@ -134,7 +134,7 @@ export function ErrorAnalysisPanel({
   const systemMeta = {
     unique: {
       label: "Unique solution",
-      className: "bg-emerald-600 text-white",
+      className: "bg-primary text-primary-foreground",
       note: "rank(A) = rank([A|b]) = n",
     },
     "no-solution": {
@@ -144,7 +144,7 @@ export function ErrorAnalysisPanel({
     },
     "infinite-solutions": {
       label: "Infinitely many solutions",
-      className: "bg-amber-500/20 text-amber-700 dark:text-amber-400",
+      className: "bg-amber-500/20 text-amber-700 dark:text-[#FBBF24]",
       note: "rank(A) = rank([A|b]) < n",
     },
   }[exact.type];
@@ -313,7 +313,7 @@ export function ErrorAnalysisPanel({
                       <TableCell className="text-center">
                         {ok ? (
                           <CheckCircle2
-                            className="h-4 w-4 text-emerald-600 inline"
+                            className="h-4 w-4 text-[#4a6b45] dark:text-[#A7C4A0] inline"
                             aria-label="small residual"
                           />
                         ) : (
